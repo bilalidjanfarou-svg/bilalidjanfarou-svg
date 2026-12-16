@@ -1,6 +1,6 @@
 # Bonjour, je suis Djanfarou Bilali
 
-Étudiant en mathématiques, développeur fullstack et passionné par les solutions numériques utiles au Togo.
+Étudiant en mathématiques, développeur fullstack|Data analyste|IA engineer 
 
 ## Technologies
 
