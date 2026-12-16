@@ -1,4 +1,4 @@
-# Bonjour, je suis Djanfarou Bilaili
+# Bonjour, je suis Djanfarou Bilali
 
 Étudiant en mathématiques, développeur backend et passionné par les solutions numériques utiles au Togo.
 
